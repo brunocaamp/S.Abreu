@@ -1,0 +1,89 @@
+:root {
+	//Default colors
+	--theme-color-light: #ffffff;
+	--theme-color-white: #ffffff;
+	--theme-color-white-rgb: 255, 255, 255;
+	--theme-color-dark: #142a5c;
+	--theme-color-gray: #f1f1f2;
+	--theme-color-gray2: #f8f5f2;
+	--theme-color-light-green: #F0F7F3;
+	--theme-color-black: #000000;
+	--theme-color-black-rgb: 0, 0, 0;
+	--theme-color-silver: #C4C4C4;
+
+	//theme colors
+	--theme-color1: #df1e31;
+	--theme-color1-rgb: 223, 30, 49;
+	--theme-color2: #142a5c;
+	--theme-color2-rgb: 20, 42, 92;
+	--theme-color3: #142a5c;
+	--theme-color3-rgb: 20, 42, 92;
+	--theme-color4: #142a5c;
+	--theme-color4-rgb: 20, 42, 92;
+	--theme-color5: #001726;
+	--theme-color5-rgb: 0, 23, 38;
+	--theme-color6: #df1e31;
+	--theme-color6-rgb: 223, 30, 49;
+	--theme-color7: #142a5c;
+	--theme-color7-rgb: 20, 42, 92;
+	--theme-color8: #365da2;
+	--theme-color8-rgb: 54, 93, 162;
+	--theme-color9: #EDC701;
+	--theme-color10: #142a5c;
+	--theme-color11: #595B62;
+
+	--bg-theme-color1: var(--theme-color1);
+	--bg-theme-color2: var(--theme-color2);
+
+	--text-color-bg-theme-color1:var(--theme-color-dark);
+	--text-color-bg-theme-color2: var(--theme-color-white);
+	--text-color-bg-theme-color6: var(--theme-color-white);
+
+	//text heading color
+	--text-color: #595b62;
+	--text-color2: #636776;
+	--text-color3: #6B7280;
+	--headings-color: #0e1d40;
+	--paragraph-light: var(--theme-color-silver);
+	--review-color: #ffc737;
+	--border-light: rgb(255 255 255 / 10%);
+	--link-color: var(--headings-color);
+	--link-hover-color: var(--headings-color);
+
+	//font family
+	--title-font: "Urbanist", sans-serif;
+	--text-font: "Urbanist", sans-serif;
+
+	//body
+	--body-font-size: 18px;
+	--body-line-height: 36px;
+	--body-font-weight: 400;
+
+	//heading font size + line-height + weight
+
+	--h1-font-size: 90px;
+	--h2-font-size: 48px;
+	--h3-font-size: 32px;
+	--h4-font-size: 24px;
+	--h5-font-size: 18px;
+	--h6-font-size: 14px;
+
+	--line-height-heading-h1: 100px;
+	--line-height-heading-h2: 60px;
+	--line-height-heading-h3: 36px;
+	--line-height-heading-h4: 36px;
+	--line-height-heading-h5: 32px;
+	--line-height-heading-h6: 28px;
+
+	--h1-font-weight: 700;
+	--h2-font-weight: 700;
+	--h3-font-weight: 700;
+	--h4-font-weight: 700;
+	--h5-font-weight: 700;
+	--h6-font-weight: 700;
+
+	//container
+	--container-width: 1344px;
+	--small-container-width: 1000px;
+	--large-container-width: 1760px;
+}
