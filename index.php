@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <?php include 'includes/modules/head.php'; ?>
 
 <body>
@@ -12,8 +12,8 @@
         <?php include 'includes/modules/home/diferenciais.php'; ?>
         <?php include 'includes/modules/home/cargas.php'; ?>
         <?php include 'includes/modules/home/rotas.php'; ?>
-        <?php include 'includes/modules/home/segurança.php'; ?>
-        <?php include 'includes/modules/home/formulario.php'; ?>
+        <?php include 'includes/modules/home/seguranca.php'; ?>
+        <?php // include 'includes/modules/home/formulario.php'; ?>
         <?php include 'includes/modules/footer.php'; ?>
     </div>
     <?php include 'includes/modules/js.php'; ?>

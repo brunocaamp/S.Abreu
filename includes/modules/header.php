@@ -3,7 +3,7 @@
     <!-- Main box -->
     <div class="logo-box">
         <div class="logo">
-            <a href="index.html"><img src="images/logo-light.png" alt="" title="S.Abreu"></a>
+            <a href="index.php" aria-label="Página Inicial"><img src="images/logo-light.png" alt="Logotipo S.Abreu Transportadora" title="S.Abreu"></a>
         </div>
     </div>
     <!--Nav Box-->
@@ -12,7 +12,7 @@
             <ul class="navigation">
                 <li><a href="index.php">Home</a></li>
                 <li><a href="sobre.php">Sobre</a></li>
-                <li><a href="frota.php">Frota</a></li>
+                <li><a href="index.php#frota">Frota</a></li>
                 <li><a href="faq.php">FAQ</a></li>
                 <li><a href="contato.php">Contato</a></li>
             </ul>
@@ -21,7 +21,7 @@
     </div>
     <div class="outer-box">
         <div class="info-box">
-            <a href="https://wa.me/5524974045981" target="_blank" class="btn-whatsapp">
+            <a href="https://wa.me/5524974045981" target="_blank" class="btn-whatsapp" aria-label="Entre em contato via WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
                 <span>Entre em contato</span>
             </a>
@@ -36,7 +36,7 @@
             <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
             <nav class="menu-box">
                 <div class="upper-box">
-                    <div class="nav-logo"><a href="index.html"><img src="images/logo-light.png" alt=""></a></div>
+                    <div class="nav-logo"><a href="index.php" aria-label="Página Inicial"><img src="images/logo-light.png" alt="Logotipo S.Abreu Transportadora"></a></div>
                     <div class="close-btn"><i class="icon fa fa-times"></i></div>
                 </div>
                 <ul class="navigation clearfix">
@@ -47,33 +47,37 @@
                         <!-- Contact Info Box -->
                         <div class="contact-info-box">
                             <i class="icon lnr-icon-phone-handset"></i>
-                            <span class="title">Call Now</span>
-                            <a href="tel:+92880098670">+92 (8800) - 98670</a>
+                            <span class="title">Whatsapp</span>
+                            <a href="https://wa.me/5524974045981">(24) 97404-5981</a>
                         </div>
                     </li>
                     <li>
                         <!-- Contact Info Box -->
                         <div class="contact-info-box">
                             <span class="icon lnr-icon-envelope1"></span>
-                            <span class="title">Send Email</span>
-                            <a href="mailto:help@company.com">help@company.com</a>
+                            <span class="title">Email</span>
+                            <a href="mailto:contato@sabreu.com.br">contato@sabreu.com.br</a>
                         </div>
                     </li>
+					
+					<!--
                     <li>
-                        <!-- Contact Info Box -->
+                       
                         <div class="contact-info-box">
                             <span class="icon lnr-icon-clock"></span>
                             <span class="title">Send Email</span>
                             Mon - Sat 8:00 - 6:30, Sunday - CLOSED
                         </div>
                     </li>
+					-->
+					
                 </ul>
-                <ul class="social-links">
+                <!--<ul class="social-links">
                     <li><a href="#"><i class="fab fa-x-twitter"></i></a></li>
                     <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
                     <li><a href="#"><i class="fab fa-pinterest"></i></a></li>
                     <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-                </ul>
+                </ul>-->
             </nav>
         </div>
         <!-- End Mobile Menu -->
@@ -82,7 +86,7 @@
             <span class="search-back-drop"></span>
             <button class="close-search"><span class="fa fa-times"></span></button>
             <div class="search-inner">
-                <form method="post" action="index.html">
+                <form method="post" action="index.php">
                     <div class="form-group">
                         <input type="search" name="search-field" value="" placeholder="Search..." required="">
                         <button type="submit"><i class="fa fa-search"></i></button>
@@ -95,13 +99,13 @@
         <!-- Sticky Header  -->
         <div class="sticky-header">
             <div class="auto-container">
-                <div class="inner-container">
+                <div class="inner-container d-flex align-items-center justify-content-between">
                     <!--Logo-->
                     <div class="logo">
-                        <a href="index.html"><img src="images/logo.png" alt=""></a>
+                        <a href="index.php" aria-label="Página Inicial"><img src="images/logo.png" alt="Logotipo S.Abreu Transportadora"></a>
                     </div>
                     <!--Right Col-->
-                    <div class="nav-outer">
+                    <div class="nav-outer d-flex align-items-center">
                         <!-- Main Menu -->
                         <nav class="main-menu">
                             <div class="navbar-collapse show collapse clearfix">
@@ -110,6 +114,12 @@
                                 </ul>
                             </div>
                         </nav><!-- Main Menu End-->
+                        
+                        <a href="https://wa.me/5524974045981" target="_blank" class="btn-whatsapp sticky-btn" aria-label="Fale Conosco via WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>Fale Conosco</span>
+                        </a>
+
                         <!--Mobile Navigation Toggler-->
                         <div class="mobile-nav-toggler"><span class="icon lnr-icon-bars"></span></div>
                     </div>

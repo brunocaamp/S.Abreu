@@ -1,0 +1,3 @@
+# Credenciais de rastreamento (Meta Conversions API) — nunca versionar
+includes/meta-config.php
+includes/meta-capi.log

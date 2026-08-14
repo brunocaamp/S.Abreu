@@ -1,176 +1,199 @@
 <!-- Cargas start here -->
-<section class="case-section white-bg pt-120 pb-120">
+<section id="cargas" class="case-section white-bg pt-120 pb-120">
     <div class="outer-box">
         <div class="sec-title center mb-50">
-            <h6 class="sub-title wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">Case study</h6>
-            <h2 class="title wow splt-txt" data-splitting>Showcasing Project & Solutions <br> for Clients case study.
-            </h2>
+            <h6 class="sub-title wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">Cargas Transportadas
+            </h6>
+            <h2 class="title wow splt-txt" data-splitting>Transporte de cargas secas para<br>diferentes segmentos</h2>
+            <p class="text wow fadeInUp mt-20" data-wow-delay="200ms" data-wow-duration="1500ms"
+                style="max-width: 800px; margin: 0 auto; line-height: 1.6;">A S.ABREU atua no
+                transporte de cargas secas para empresas de diversos setores da economia, oferecendo soluções logísticas
+                especializadas. Atendemos operações que exigem
+                planejamento, segurança e responsabilidade em todas as etapas do transporte.</p>
         </div>
         <div class="swiper case-slider">
             <div class="swiper-wrapper">
+
+                <!-- Card 1 -->
                 <div class="swiper-slide">
                     <div class="case-block">
                         <div class="inner-box">
                             <figure class="image">
-                                <img src="images/case/case-image1.jpg" alt="Image">
+                                <img src="images/case/bobina_aço.jpg" alt="Bobinas de aço">
                             </figure>
                             <div class="content-box">
-                                <span class="sub-title">Cyber Security</span>
-                                <h4 class="title"><a href="page-case.html">Revolutionizing Brand Strategy</a></h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Bobinas de
+                                        aço</a></h4>
                             </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
-                                <span class="sub-title">Cyber Security</span>
-                                <h4 class="title"><a href="page-case-details.html">Revolutionizing Brand Strategy</a>
-                                </h4>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="case-block">
-                        <div class="inner-box">
-                            <figure class="image">
-                                <img src="images/case/case-image2.jpg" alt="Image">
-                            </figure>
-                            <div class="content-box">
-                                <span class="sub-title">IT Solution</span>
-                                <h4 class="title"><a href="page-case.html">Technology and artificial Maintenance</a>
-                                </h4>
-                            </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
-                            <div class="hover-content">
-                                <span class="sub-title">IT Solution</span>
-                                <h4 class="title"><a href="page-case-details.html">Technology and artificial
-                                        Maintenance</a></h4>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="case-block">
-                        <div class="inner-box">
-                            <figure class="image">
-                                <img src="images/case/case-image3.jpg" alt="Image">
-                            </figure>
-                            <div class="content-box">
-                                <span class="sub-title">Business Consultation</span>
-                                <h4 class="title"><a href="page-case.html">Business Strategy to Cut Costs by 30%</a>
-                                </h4>
-                            </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
-                            <div class="hover-content">
-                                <span class="sub-title">Business Consultation</span>
-                                <h4 class="title"><a href="page-case-details.html">Business Strategy to Cut Costs by
-                                        30%</a></h4>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-slide">
-                    <div class="case-block">
-                        <div class="inner-box">
-                            <figure class="image">
-                                <img src="images/case/case-image4.jpg" alt="Image">
-                            </figure>
-                            <div class="content-box">
-                                <span class="sub-title">Digital Agency</span>
-                                <h4 class="title"><a href="page-case.html">Transforming Legacy Systems</a></h4>
-                            </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
-                            <div class="hover-content">
-                                <span class="sub-title">Digital Agency</span>
-                                <h4 class="title"><a href="page-case-details.html">Transforming Legacy Systems</a></h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Bobinas de
+                                        aço</a></h4>
                             </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Card 2 -->
                 <div class="swiper-slide">
                     <div class="case-block">
                         <div class="inner-box">
                             <figure class="image">
-                                <img src="images/case/case-image1.jpg" alt="Image">
+                                <img src="images/case/graos.jpg" alt="Grãos">
                             </figure>
                             <div class="content-box">
-                                <span class="sub-title">Cyber Security</span>
-                                <h4 class="title"><a href="page-case.html">Revolutionizing Brand Strategy</a></h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Grãos</a></h4>
                             </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
-                                <span class="sub-title">Cyber Security</span>
-                                <h4 class="title"><a href="page-case-details.html">Revolutionizing Brand Strategy</a>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Grãos</a></h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="swiper-slide">
+                    <div class="case-block">
+                        <div class="inner-box">
+                            <figure class="image">
+                                <img src="images/case/pisos.jpg" alt="Pisos">
+                            </figure>
+                            <div class="content-box">
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Pisos</a></h4>
+                            </div>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
+                            <div class="hover-content">
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Pisos</a></h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="swiper-slide">
+                    <div class="case-block">
+                        <div class="inner-box">
+                            <figure class="image">
+                                <img src="images/case/porcelanatos.jpg" alt="Porcelanatos">
+                            </figure>
+                            <div class="content-box">
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Porcelanatos</a>
+                                </h4>
+                            </div>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
+                            <div class="hover-content">
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Porcelanatos</a>
                                 </h4>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Card 5 -->
                 <div class="swiper-slide">
                     <div class="case-block">
                         <div class="inner-box">
                             <figure class="image">
-                                <img src="images/case/case-image2.jpg" alt="Image">
+                                <img src="images/case/materiais_construcao.jpg" alt="Materiais de construção">
                             </figure>
                             <div class="content-box">
-                                <span class="sub-title">IT Solution</span>
-                                <h4 class="title"><a href="page-case.html">Technology and artificial Maintenance</a>
-                                </h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Materiais de
+                                        construção</a></h4>
                             </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
-                                <span class="sub-title">IT Solution</span>
-                                <h4 class="title"><a href="page-case-details.html">Technology and artificial
-                                        Maintenance</a></h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Materiais de
+                                        construção</a></h4>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Card 6 -->
                 <div class="swiper-slide">
                     <div class="case-block">
                         <div class="inner-box">
                             <figure class="image">
-                                <img src="images/case/case-image3.jpg" alt="Image">
+                                <img src="images/case/acucar.jpg" alt="Açúcar">
                             </figure>
                             <div class="content-box">
-                                <span class="sub-title">Business Consultation</span>
-                                <h4 class="title"><a href="page-case.html">Business Strategy to Cut Costs by 30%</a>
-                                </h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Açúcar</a></h4>
                             </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
-                                <span class="sub-title">Business Consultation</span>
-                                <h4 class="title"><a href="page-case-details.html">Business Strategy to Cut Costs by
-                                        30%</a></h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Açúcar</a></h4>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Card 7 -->
                 <div class="swiper-slide">
                     <div class="case-block">
                         <div class="inner-box">
                             <figure class="image">
-                                <img src="images/case/case-image4.jpg" alt="Image">
+                                <img src="images/case/insumos_industriais.jpg" alt="Insumos industriais">
                             </figure>
                             <div class="content-box">
-                                <span class="sub-title">Digital Agency</span>
-                                <h4 class="title"><a href="page-case.html">Transforming Legacy Systems</a></h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Insumos
+                                        industriais</a></h4>
                             </div>
-                            <a class="arry-btn" href="page-case-details.html"><i
-                                    class="fa-regular fa-arrow-up-right"></i></a>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
-                                <span class="sub-title">Digital Agency</span>
-                                <h4 class="title"><a href="page-case-details.html">Transforming Legacy Systems</a></h4>
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Insumos
+                                        industriais</a></h4>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Card 8 -->
+				<!--
+                <div class="swiper-slide">
+                    <div class="case-block">
+                        <div class="inner-box">
+                            <figure class="image">
+                                <img src="images/case/cargas_gerais.jpg" alt="Cargas secas em geral">
+                            </figure>
+                            <div class="content-box">
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Cargas secas em
+                                        geral</a></h4>
+                            </div>
+                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                                    class="fa-solid fa-truck-fast"></i></a>
+                            <div class="hover-content">
+                                <span class="sub-title">Carga Seca</span>
+                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Cargas secas em
+                                        geral</a></h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+				-->
+
             </div>
         </div>
     </div>

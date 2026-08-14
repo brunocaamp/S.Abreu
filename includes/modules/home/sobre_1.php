@@ -1,49 +1,54 @@
 <!-- Sobre 1 start here -->
-<section class="about-section-seven pt-120 paralax__animation">
-  <div class="rectangle-shape"><img class="animation__arryUpDown" src="images/about/rectangle-shape.png" alt=""></div>
+<section class="about-section-seven pt-180 paralax__animation">
   <div class="container">
     <div class="row g-5">
-      <div class="col-lg-5 image-column wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+      <div class="col-lg-6 image-column wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
         <div class="inner-column">
           <div data-depth="0.01" class="image1 overlay-anim">
-            <img src="images/about/about-seven-image1.jpg" alt="Image">
+            <img src="images/about/about-seven-image1.png" alt="Operações de transporte da S.Abreu">
           </div>
-          <div class="image2 overlay-anim" data-depth="0.05">
-            <img src="images/about/about-seven-image2.jpg" alt="Image">
-          </div>
+
         </div>
       </div>
-      <div class="col-lg-6 offset-lg-1 content-column">
+      <div class="col-lg-6 content-column">
         <div class="inner-column">
           <div class="content-box">
             <div class="sec-title">
-              <h6 class="sub-title wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">about us</h6>
-              <h2 class="title wow splt-txt" data-splitting>Ensure the success of your business venture…</h2>
-              <p class="text wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">Consumers today
-                increasingly rely on digital channels to research products. We analyze brands and their offerings,
-                engaging with them accordingly. Meanwhile, 51% of consumers. We strive to develop real-world</p>
+              <h6 class="sub-title wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">Sobre a S.ABREU</h6>
+              <h2 class="title wow splt-txt" data-splitting>Sempre preparados para grandes desafios
+                logísticos</h2>
+              <p class="text wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">A S.ABREU LTDA nasceu em
+                2017 com o objetivo de oferecer soluções eficientes para o transporte de cargas secas em diferentes
+                regiões do Brasil. Ao longo dos anos, a empresa consolidou sua atuação principalmente nas rotas que
+                conectam o Rio de Janeiro e demais estados do Sudeste à região Norte do país, atendendo empresas que
+                precisam de um parceiro logístico confiável, ágil e comprometido.</p>
+              <p class="text wow fadeInUp" data-wow-delay="300ms" data-wow-duration="1500ms">Com uma estrutura
+                operacional preparada, frota diversificada e veículos monitorados 24 horas por dia, a S.ABREU oferece
+                mais segurança para empresas que precisam transportar cargas de grande volume, peso e valor operacional.
+              </p>
             </div>
           </div>
-          <div class="list">
-            <ul class="mt-30 wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
-              <li><i class="fa-solid fa-check"></i> Growing Net Sales In Year 2024</li>
-              <li><i class="fa-solid fa-check"></i> Business Consultancy</li>
+          <div class="list custom_list">
+            <ul class="mt-30 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+              <li><i class="fa-solid fa-truck-fast"></i> Parceiro logístico ágil e confiável</li>
+              
             </ul>
-            <ul class="mt-30 wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
-              <li><i class="fa-solid fa-check"></i> Skilled Creative Team</li>
-              <li><i class="fa-solid fa-check"></i> We offer you solutions</li>
+			
+			<ul class="mt-30 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+			<li><i class="fa-solid fa-map-location-dot"></i> Rotas do Sudeste ao Norte do Brasil</li>
+			</ul>
+			
+			<ul class="mt-30 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+			<li><i class="fa-solid fa-truck-moving"></i> Frota diversificada e preparada</li>
+			</ul>
+			
+            <ul class="mt-30 wow fadeInUp" data-wow-delay="500ms" data-wow-duration="1500ms">
+              
+              <li><i class="fa-solid fa-shield-halved"></i> Veículos monitorados 24 horas</li>
             </ul>
           </div>
-          <div class="info">
-            <a href="page-services.html" class="btn-two">Find Services</a>
-            <div class="user">
-              <div class="image">
-                <img src="images/about/about-four-user.png" alt="Image">
-              </div>
-              <div>
-                <img src="images/about/about-four-sign.png" alt="Image">
-              </div>
-            </div>
+          <div class="info mt-40 wow fadeInUp" data-wow-delay="600ms" data-wow-duration="1500ms">
+            <a href="index.php#frota" class="btn-two">Conheça nossa frota!</a>
           </div>
 
         </div>

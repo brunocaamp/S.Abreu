@@ -3,23 +3,28 @@
 	overflow: hidden;
 	position: relative;
 	z-index: 1;
-	&.white-bg{
+
+	&.white-bg {
 		margin: 0px 30px;
 		border-radius: 30px;
 		background-color: var(--theme-color-white);
-		.title{
-			br{
-				@include media-breakpoint-down(md){
+
+		.title {
+			br {
+				@include media-breakpoint-down(md) {
 					display: none;
 				}
 			}
 		}
+
 		.outer-box {
 			padding: 0 20px;
 		}
 	}
+
 	.outer-box {
 		padding: 0 50px;
+
 		@include media-breakpoint-down(md) {
 			padding: 0 12px;
 		}
@@ -39,18 +44,33 @@
 	}
 }
 
+.case-slider {
+	.swiper-slide {
+		height: auto;
+	}
+}
+
 .case-block {
+	height: 100%;
+
 	.inner-box {
 		border-radius: 15px;
 		overflow: hidden;
 		position: relative;
 		z-index: 1;
+		height: 100%;
+
 		.image {
+			height: 100%;
+
 			img {
 				transition: all 300ms ease;
 				width: 100%;
+				height: 100%;
+				object-fit: cover;
 			}
 		}
+
 		.content-box {
 			background-color: rgba(var(--theme-color-white-rgb), 0.93);
 			backdrop-filter: blur(89px);
@@ -70,10 +90,13 @@
 				color: var(--theme-color-dark);
 				font-size: 14px;
 				line-height: 30px;
+				text-transform: none;
 			}
+
 			.title {
 				max-width: 300px;
 				margin-bottom: 0;
+				text-transform: none;
 			}
 		}
 
@@ -85,17 +108,22 @@
 			width: 85%;
 			transition: all 300ms ease;
 			z-index: 1;
+
 			.sub-title {
 				font-weight: 600;
 				color: var(--theme-color-white);
 				font-size: 14px;
 				line-height: 30px;
+				text-transform: none;
 			}
+
 			.title {
 				max-width: 300px;
 				color: var(--theme-color-white);
 				margin-bottom: 0;
+				text-transform: none;
 			}
+
 			opacity: 0;
 			visibility: hidden;
 		}
@@ -109,13 +137,11 @@
 			opacity: 0;
 			visibility: hidden;
 			transition: all 300ms ease;
-			background: linear-gradient(
-				180deg,
-				rgba(0, 0, 0, 0) 0%,
-				rgba(0, 0, 0, 0) 19.36%,
-				var(--theme-color4) 71.26%,
-				var(--theme-color4) 100%
-			);
+			background: linear-gradient(180deg,
+					rgba(0, 0, 0, 0) 0%,
+					rgba(0, 0, 0, 0) 19.36%,
+					var(--theme-color4) 71.26%,
+					var(--theme-color4) 100%);
 			z-index: 0;
 			content: "";
 		}
@@ -138,9 +164,11 @@
 			border-radius: 50%;
 			z-index: 1;
 			transition: all 300ms ease;
+
 			i {
 				transition: all 300ms ease;
 			}
+
 			&::after {
 				width: 90px;
 				height: 90px;
@@ -154,11 +182,13 @@
 				z-index: -1;
 				transition: all 100ms ease;
 			}
+
 			&:hover {
 				i {
 					display: inline-block;
 					transform: rotate(45deg);
 				}
+
 				&::after {
 					top: 0;
 					left: 0;
@@ -172,21 +202,25 @@
 				opacity: 1;
 				visibility: visible;
 			}
+
 			.image {
 				img {
 					filter: grayscale(100%);
 				}
 			}
+
 			.arry-btn {
 				top: 50%;
 				opacity: 1;
 				visibility: visible;
 			}
+
 			.content-box {
 				bottom: 0;
 				opacity: 0;
 				visibility: hidden;
 			}
+
 			.hover-content {
 				opacity: 1;
 				visibility: visible;
@@ -195,6 +229,7 @@
 		}
 	}
 }
+
 // Case area start here ***
 
 // Case three area start here ***
@@ -218,6 +253,7 @@
 		bottom: 0;
 		left: 0;
 		z-index: -1;
+
 		.box1 {
 			height: 100%;
 			width: 50%;
@@ -226,6 +262,7 @@
 			bottom: 0;
 			left: 0;
 		}
+
 		.box2 {
 			width: 100%;
 			height: 50%;
@@ -239,6 +276,7 @@
 	.outer-box {
 		display: flex;
 		align-items: center;
+
 		@include media-breakpoint-down(xl) {
 			flex-direction: column;
 		}
@@ -254,10 +292,12 @@
 		.inner-column {
 			max-width: 510px;
 			margin: 60px 120px 60px auto;
+
 			.text {
 				font-size: 16px;
 				line-height: 30px;
 			}
+
 			.info {
 				li {
 					display: flex;
@@ -266,6 +306,7 @@
 					font-size: 16px;
 					font-weight: 500;
 					color: var(--theme-color-white);
+
 					&:not(:last-child) {
 						margin-bottom: 10px;
 					}
@@ -294,6 +335,7 @@
 
 	.image {
 		overflow: hidden;
+
 		img {
 			width: 100%;
 		}
@@ -313,9 +355,11 @@
 		z-index: 1;
 		opacity: 0;
 		visibility: hidden;
+
 		i {
 			transition: all 300ms ease;
 		}
+
 		&:hover {
 			i {
 				transform: rotate(45deg);
@@ -330,6 +374,7 @@
 		bottom: 40px;
 		left: 45px;
 		z-index: 1;
+
 		.title {
 			padding: 5px 20px;
 			color: var(--theme-color-white);
@@ -340,6 +385,7 @@
 			transform: translateY(-10px);
 			margin-bottom: 0;
 		}
+
 		.sub-title {
 			display: inline-block;
 			padding-left: 20px;
@@ -360,7 +406,9 @@
 			opacity: 1;
 			visibility: visible;
 		}
+
 		.content {
+
 			.title,
 			.sub-title {
 				opacity: 1;
@@ -370,4 +418,24 @@
 		}
 	}
 }
+
 // Case three area end here ***
+
+.map_1 {
+	right: 180px;
+	top: -20px;
+	filter: drop-shadow(0px 10px 30px rgba(10, 15, 27, 0.2)) drop-shadow(10px 20px 40px rgba(10, 15, 27, 0.1));
+}
+
+.container_frotas {
+	width: 100%;
+	padding-right: var(--bs-gutter-x);
+	padding-left: var(--bs-gutter-x);
+	margin-right: auto;
+	margin-left: 15vw;
+
+	@include media-breakpoint-down(md) {
+		margin-left: 0;
+		padding-left: var(--bs-gutter-x);
+	}
+}

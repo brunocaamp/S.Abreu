@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <?php include 'includes/modules/head.php'; ?>
 
 <body>
@@ -9,7 +9,7 @@
         <?php include 'includes/modules/sobre/sobre.php'; ?>
         <?php include 'includes/modules/sobre/values.php'; ?>
         <?php include 'includes/modules/sobre/vantagens.php'; ?>
-        <?php include 'includes/modules/home/formulario.php'; ?>
+        <?php //include 'includes/modules/home/formulario.php'; ?>
         <?php include 'includes/modules/footer.php'; ?>
     </div>
     <?php include 'includes/modules/js.php'; ?>

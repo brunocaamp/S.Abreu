@@ -114,7 +114,7 @@
             <div class="col-xl-6 image-column">
                 <div class="inner-column">
                     <figure class="image">
-                        <img class="wow imageUpToDown" src="images/choose/choose-image7.jpg" alt="Image">
+                        <img class="wow imageUpToDown" src="images/choose/choose-image7.jpg" alt="Frota de caminhões para Cargas de Retorno">
                         <div class="outer-box fadeInRight">
                             <div class="icon">
                                 <svg width="51" height="50" viewBox="0 0 51 50" fill="none"

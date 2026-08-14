@@ -56,6 +56,9 @@ Page Title
     font-size: 64px;
     color: #ffffff;
     margin-bottom: 17px;
+    @media only screen and (max-width: 767px) {
+      line-height: 60px;
+    }
   }
   .text {
     position: relative;

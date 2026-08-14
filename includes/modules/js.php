@@ -20,3 +20,5 @@
 <script src="js/splitType.js"></script>
 <script src="js/script-gsap.js"></script>
 <script src="js/script.js"></script>
+<script src="js/form-envio.js"></script>
+<script src="js/wa-track.js"></script>

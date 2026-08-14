@@ -5,7 +5,7 @@
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <div class="outer-box">
-                        <div class="banner-shape-bg"><img src="images/banner/banner-five-bg-shape.png" alt=""></div>
+                        <div class="banner-shape-bg"><img src="images/banner/banner-five-bg-shape.png" alt="" aria-hidden="true"></div>
                         <div class="box_text">
                             <div class="banner-content">
                                 <h1 class="banner-title"><span class="span_title">Transporte de cargas secas</span> com
@@ -16,8 +16,8 @@
                                 </p> -->
                                 <div class="hero-buttons wow fadeInUp" data-wow-delay="400ms"
                                     data-wow-duration="1500ms">
-                                    <a href="#sobre" class="btn-one btn-one-rounded">
-                                        Saiba mais <i class="fa-regular fa-arrow-right"></i>
+                                    <a href="sobre.php" class="btn-one btn-one-rounded">
+                                        Saiba mais <i class="fa-solid fa-arrow-right"></i>
                                     </a>
                                     <a href="https://wa.me/5524974045981" target="_blank" class="btn-whatsapp outline">
                                         <i class="fa-brands fa-whatsapp"></i>
@@ -29,7 +29,7 @@
                             <div class="hero-stats-card">
                                 <div class="hero-stat-item">
                                     <div class="hero-stat-number">
-                                        +<span class="hero-counter" data-target="9">0</span>
+                                        <span class="hero-counter" data-target="9">0</span>+
                                     </div>
                                     <div class="hero-stat-label">Anos de<br>Experiência</div>
                                 </div>
@@ -57,8 +57,8 @@
                 </div>
             </div>
             <!-- <div class="btn-wrp">
-                <button class="banner-slider-five-prev"><i class="fa-regular fa-angle-left"></i></button>
-                <button class="banner-slider-five-next"><i class="fa-regular fa-angle-right"></i></button>
+                <button class="banner-slider-five-prev"><i class="fa-solid fa-angle-left"></i></button>
+                <button class="banner-slider-five-next"><i class="fa-solid fa-angle-right"></i></button>
             </div> -->
         </div>
     </div>
