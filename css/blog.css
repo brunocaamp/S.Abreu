@@ -1,0 +1,118 @@
+/* =========================================================
+   Blog S.Abreu — estilos complementares
+   Carregado apenas nas páginas de blog (blog.php e posts).
+   ========================================================= */
+
+/* ---------- Tipografia do artigo ---------- */
+.blog-article p {
+    margin-bottom: 20px;
+    line-height: 1.9;
+    color: var(--text-color);
+}
+.blog-article h3 {
+    font-size: 24px;
+    line-height: 1.35;
+    margin: 36px 0 16px;
+    color: var(--headings-color);
+}
+.blog-article ul {
+    margin: 0 0 26px;
+    padding: 0;
+    list-style: none;
+}
+.blog-article ul li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+.blog-article ul li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 12px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--theme-color1);
+}
+.blog-article strong { color: var(--headings-color); }
+
+/* ---------- CTA dentro do post ---------- */
+.blog-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 45px;
+    padding: 34px 40px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, var(--theme-color2) 0%, var(--theme-color1) 100%);
+}
+.blog-cta__text h3 {
+    color: #fff;
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+.blog-cta__text p {
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+}
+.blog-cta .theme-btn { flex-shrink: 0; }
+@media (max-width: 575.98px) {
+    .blog-cta { padding: 26px 24px; }
+    .blog-cta__text h3 { font-size: 20px; }
+}
+
+/* ---------- Sidebar CTA ---------- */
+.sidebar__cta {
+    position: relative;
+    display: block;
+    padding: 40px 30px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: linear-gradient(160deg, var(--theme-color2) 0%, var(--theme-color1) 100%);
+    color: #fff;
+}
+.sidebar__cta h3 { color: #fff; font-size: 22px; margin: 0 0 12px; }
+.sidebar__cta p { color: rgba(255, 255, 255, 0.9); margin: 0 0 22px; }
+.sidebar__cta .theme-btn { width: 100%; text-align: center; }
+.sidebar__cta-wa {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    font-weight: 700;
+    color: #fff;
+    font-size: 18px;
+}
+.sidebar__cta-wa:hover { color: #fff; opacity: .85; }
+
+/* ---------- Listagem do blog ---------- */
+.blog-list-section .blog-block-two { margin-bottom: 30px; }
+.blog-list-section .blog-block-two .inner-box { height: 100%; }
+.blog-block-two .content-box .title a { color: inherit; transition: all .3s ease; }
+.blog-block-two .content-box .title a:hover { color: var(--theme-color1); }
+.blog-block-two .content-box .excerpt {
+    margin-top: 12px;
+    margin-bottom: 18px;
+    color: var(--text-color);
+    line-height: 1.7;
+}
+.blog-block-two .image-box .image img { aspect-ratio: 16 / 10; object-fit: cover; }
+
+/* ---------- Related ---------- */
+.related-posts .blog-block-two .image-box .image img { aspect-ratio: 16 / 10; object-fit: cover; }
+.related-posts .blog-block-two .content-box .title { font-size: 18px; line-height: 1.4; }
+.related-posts .blog-block-two .content-box .title a { color: inherit; transition: all .3s ease; }
+.related-posts .blog-block-two .content-box .title a:hover { color: var(--theme-color1); }
+
+/* Ícones dos metadados */
+.blog-details__meta li a i,
+.sidebar__post-content-meta i,
+.blog-block-two .content-box .info li a i { margin-right: 6px; color: var(--theme-color2); }
+
+/* Imagem de capa do post com proporção consistente */
+.blog-details__img img { aspect-ratio: 16 / 9; object-fit: cover; }

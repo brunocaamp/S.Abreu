@@ -3,6 +3,7 @@
 <?php include 'includes/modules/head.php'; ?>
 
 <body>
+    <?php include 'includes/GTM_body.php'; ?>
     <div class="page-wrapper">
         <?php include 'includes/modules/header.php'; ?>
         <?php include 'includes/modules/home/hero.php'; ?>

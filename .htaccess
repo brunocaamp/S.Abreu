@@ -1,0 +1,25 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # /blog/nome-do-post/ -> blog-post.php?slug=nome-do-post
+    RewriteRule ^blog/([a-z0-9-]+)/?$ blog-post.php?slug=$1 [L,QSA]
+
+    # Redirecionamentos 301 das antigas URLs estáticas de post para as novas URLs dinâmicas
+    RewriteCond %{REQUEST_URI} ^(.*)/blog-erros-contratar-transportadora-escoamento-safra\.php$
+    RewriteRule ^ %1/blog/erros-contratar-transportadora-escoamento-safra/ [R=301,L]
+
+    RewriteCond %{REQUEST_URI} ^(.*)/blog-monitoramento-24h-visibilidade-tempo-real\.php$
+    RewriteRule ^ %1/blog/monitoramento-24h-visibilidade-tempo-real/ [R=301,L]
+
+    RewriteCond %{REQUEST_URI} ^(.*)/blog-papel-estrategico-transportadora-escoamento-graos\.php$
+    RewriteRule ^ %1/blog/papel-estrategico-transportadora-escoamento-graos/ [R=301,L]
+
+    RewriteCond %{REQUEST_URI} ^(.*)/blog-rastreamento-monitoramento-24h-cargas-alto-valor\.php$
+    RewriteRule ^ %1/blog/rastreamento-monitoramento-24h-cargas-alto-valor/ [R=301,L]
+
+    RewriteCond %{REQUEST_URI} ^(.*)/blog-riscos-transporte-bobinas-aco\.php$
+    RewriteRule ^ %1/blog/riscos-transporte-bobinas-aco/ [R=301,L]
+
+    RewriteCond %{REQUEST_URI} ^(.*)/blog-transporte-bobinas-aco-guia-definitivo\.php$
+    RewriteRule ^ %1/blog/transporte-bobinas-aco-guia-definitivo/ [R=301,L]
+</IfModule>
