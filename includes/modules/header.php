@@ -22,7 +22,7 @@
     </div>
     <div class="outer-box">
         <div class="info-box">
-            <a href="https://wa.me/5524974045981" target="_blank" class="btn-whatsapp" aria-label="Entre em contato via WhatsApp">
+            <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank" class="btn-whatsapp" aria-label="Entre em contato via WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
                 <span>Entre em contato</span>
             </a>
@@ -49,7 +49,7 @@
                         <div class="contact-info-box">
                             <i class="icon lnr-icon-phone-handset"></i>
                             <span class="title">Whatsapp</span>
-                            <a href="https://wa.me/5524974045981">(24) 97404-5981</a>
+                            <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!">(24) 97404-5981</a>
                         </div>
                     </li>
                     <li>
@@ -116,7 +116,7 @@
                             </div>
                         </nav><!-- Main Menu End-->
                         
-                        <a href="https://wa.me/5524974045981" target="_blank" class="btn-whatsapp sticky-btn" aria-label="Fale Conosco via WhatsApp">
+                        <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank" class="btn-whatsapp sticky-btn" aria-label="Fale Conosco via WhatsApp">
                             <i class="fa-brands fa-whatsapp"></i>
                             <span>Fale Conosco</span>
                         </a>

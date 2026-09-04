@@ -56,7 +56,7 @@
                         </div>
                     </div> -->
                     <div class="info mt-40 wow fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
-                        <a class="btn-one-rounded" href="https://wa.me/5524974045981" target="_blank">Fale com a S.ABREU
+                        <a class="btn-one-rounded" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Fale com a S.ABREU
                             <i class="fa-solid fa-angle-right"></i></a>
                     </div>
                 </div>

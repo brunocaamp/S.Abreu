@@ -47,7 +47,7 @@
                                 <i class="fa-light fa-phone-flip" style="font-size: 3.5rem; color: var(--theme-color1);"></i>
                             </div>
                             <h4 class="title">WhatsApp</h4>
-                            <p class="text mt-2"><a href="https://wa.me/5524974045981">+55 (24) 97404-5981</a><br>Atendimento de Seg a Sex</p>
+                            <p class="text mt-2"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!">+55 (24) 97404-5981</a><br>Atendimento de Seg a Sex</p>
                         </div>
                     </div>
                 </div>

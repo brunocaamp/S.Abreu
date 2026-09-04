@@ -24,7 +24,7 @@
                         </div>
                         <div class="text">
                             <p>Atendimento via WhatsApp</p>
-                            <a href="https://wa.me/5524974045981" target="_blank">+55 24 97404-5981</a>
+                            <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">+55 24 97404-5981</a>
                         </div>
                     </div>
                 </div>

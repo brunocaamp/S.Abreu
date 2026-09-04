@@ -57,7 +57,7 @@
                                 </li>
                                 <li>
                                     <i class="fa-light fa-phone-flip"></i>
-                                    <a href="https://wa.me/5524974045981">+55 (24) 97404-5981</a>
+                                    <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!">+55 (24) 97404-5981</a>
                                 </li>
                             </ul>
                         </div>
@@ -77,7 +77,7 @@
 	<!-- Footer area end here -->
 
 <!-- WhatsApp Float Button -->
-<a href="https://wa.me/5524974045981?text=Olá,%20venho%20do%20site.%20Gostaria%20de%20saber%20mais!"
+<a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!"
    class="whatsapp-float"
    target="_blank"
    rel="noopener noreferrer"

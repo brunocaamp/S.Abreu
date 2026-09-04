@@ -211,7 +211,7 @@ if ($slug !== null) {
                                 <h3>Solicite sua cotação</h3>
                                 <p>Transporte de cargas secas com segurança e monitoramento 24h por todo o Brasil.</p>
                                 <a href="contato.php" class="theme-btn btn-style-one"><span class="btn-title">Fale com a S.Abreu</span></a>
-                                <a href="https://wa.me/5524974045981" target="_blank" rel="noopener noreferrer" class="sidebar__cta-wa"><i class="fa-brands fa-whatsapp"></i> (24) 97404-5981</a>
+                                <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank" rel="noopener noreferrer" class="sidebar__cta-wa"><i class="fa-brands fa-whatsapp"></i> (24) 97404-5981</a>
                             </div>
                         </div>
                     </div>

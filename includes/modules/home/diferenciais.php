@@ -17,7 +17,7 @@
                             excelência e total confiabilidade.</p>
                     </div>
                     <div class="btn-wrp wow fadeInUp" data-wow-delay="300ms" data-wow-duration="1500ms">
-                        <a href="https://wa.me/5524974045981" target="_blank" class="btn-whatsapp">
+                        <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank" class="btn-whatsapp">
                             <i class="fa-brands fa-whatsapp"></i>
                             <span>Entre em contato</span>
                         </a>

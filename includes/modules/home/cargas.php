@@ -23,14 +23,14 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Bobinas de
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Bobinas de
                                         aço</a></h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Bobinas de
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Bobinas de
                                         aço</a></h4>
                             </div>
                         </div>
@@ -46,13 +46,13 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Grãos</a></h4>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Grãos</a></h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Grãos</a></h4>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Grãos</a></h4>
                             </div>
                         </div>
                     </div>
@@ -67,13 +67,13 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Pisos</a></h4>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Pisos</a></h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Pisos</a></h4>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Pisos</a></h4>
                             </div>
                         </div>
                     </div>
@@ -88,14 +88,14 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Porcelanatos</a>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Porcelanatos</a>
                                 </h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Porcelanatos</a>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Porcelanatos</a>
                                 </h4>
                             </div>
                         </div>
@@ -111,14 +111,14 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Materiais de
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Materiais de
                                         construção</a></h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Materiais de
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Materiais de
                                         construção</a></h4>
                             </div>
                         </div>
@@ -134,13 +134,13 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Açúcar</a></h4>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Açúcar</a></h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Açúcar</a></h4>
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Açúcar</a></h4>
                             </div>
                         </div>
                     </div>
@@ -155,14 +155,14 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Insumos
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Insumos
                                         industriais</a></h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Insumos
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Insumos
                                         industriais</a></h4>
                             </div>
                         </div>
@@ -179,14 +179,14 @@
                             </figure>
                             <div class="content-box">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Cargas secas em
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Cargas secas em
                                         geral</a></h4>
                             </div>
-                            <a class="arry-btn" href="https://wa.me/5524974045981" target="_blank"><i
+                            <a class="arry-btn" href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank"><i
                                     class="fa-solid fa-truck-fast"></i></a>
                             <div class="hover-content">
                                 <span class="sub-title">Carga Seca</span>
-                                <h4 class="title"><a href="https://wa.me/5524974045981" target="_blank">Cargas secas em
+                                <h4 class="title"><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank">Cargas secas em
                                         geral</a></h4>
                             </div>
                         </div>

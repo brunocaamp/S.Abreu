@@ -30,7 +30,7 @@
                         </ul>
                     </div> -->
                     <div class="info mt-40 wow fadeInUp" data-wow-delay="600ms" data-wow-duration="1500ms">
-                        <a href="https://wa.me/5524974045981" target="_blank" class="btn-two">Fale com a S.ABREU <i
+                        <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" target="_blank" class="btn-two">Fale com a S.ABREU <i
                                 class="fa-solid fa-angle-right"></i></a>
                     </div>
 

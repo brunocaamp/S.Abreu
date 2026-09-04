@@ -37,9 +37,9 @@
                     style="background-image: url('images/service/Quarto Eixo.jpg');">
                     <div class="frota-card__overlay"></div>
                     <div class="frota-card__content">
-                        <h3><a href="https://wa.me/5524974045981">Quarto Eixo</a></h3>
+                        <h3><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!">Quarto Eixo</a></h3>
                         <p>Opção robusta para transporte de cargas pesadas, oferecendo boa capacidade operacional.</p>
-                        <a href="https://wa.me/5524974045981" class="btn-two btn-sm">Faça um orçamento <i
+                        <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" class="btn-two btn-sm">Faça um orçamento <i
                                 class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
@@ -49,9 +49,9 @@
                     style="background-image: url('images/service/Graneleiro Bitrem.jpg');">
                     <div class="frota-card__overlay"></div>
                     <div class="frota-card__content">
-                        <h3><a href="https://wa.me/5524974045981">Graneleiro Bitrem 7 eixos</a></h3>
+                        <h3><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!">Graneleiro Bitrem 7 eixos</a></h3>
                         <p>Solução indicada para transporte de cargas secas a granel e cargas de grande volume.</p>
-                        <a href="https://wa.me/5524974045981" class="btn-two btn-sm">Faça um orçamento <i
+                        <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" class="btn-two btn-sm">Faça um orçamento <i
                                 class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
@@ -61,9 +61,9 @@
                     style="background-image: url('images/service/Vanderleia.jpg');">
                     <div class="frota-card__overlay"></div>
                     <div class="frota-card__content">
-                        <h3><a href="https://wa.me/5524974045981">Vanderleia 3 eixos separados</a></h3>
+                        <h3><a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!">Vanderleia 3 eixos separados</a></h3>
                         <p>Veículo versátil para diferentes tipos de cargas secas.</p>
-                        <a href="https://wa.me/5524974045981" class="btn-two btn-sm">Faça um orçamento <i
+                        <a href="https://wa.me/5524974045981?text=Ol%C3%A1,%20venho%20do%20site.%20Gostaria%20de%20fazer%20uma%20cota%C3%A7%C3%A3o!" class="btn-two btn-sm">Faça um orçamento <i
                                 class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
